@@ -1,0 +1,43 @@
+# .gitee/ISSUE_TEMPLATE/feedback_feature.yml
+name: 使用反馈 / 功能建议
+description: 你已经在使用插件，想反馈体验或建议改进方向。
+title: "[反馈]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 当前反馈请基于固定环境：
+        > Windows / VS Code ≥ 1.103 / ESP32-S3 / USB / ST7789
+
+  - type: textarea
+    id: usecase
+    attributes:
+      label: 你主要用这个插件做什么？
+      placeholder: 例如点亮屏幕、跑 Demo、学习 LVGL、做 UI 原型等。
+    validations:
+      required: true
+
+  - type: textarea
+    id: best
+    attributes:
+      label: 哪一步你觉得最有价值？
+      placeholder: 一句话即可。
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain
+    attributes:
+      label: 哪一步最别扭 / 最浪费时间？
+      placeholder: 一句话即可。
+    validations:
+      required: true
+
+  - type: textarea
+    id: onechange
+    attributes:
+      label: 如果只能优先改一件事，你最希望改什么？
+      placeholder: 尽量具体到“哪一步 + 希望变成什么样”。
+    validations:
+      required: true

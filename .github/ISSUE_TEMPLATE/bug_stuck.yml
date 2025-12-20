@@ -1,0 +1,66 @@
+# .github/ISSUE_TEMPLATE/bug_stuck.yml
+name: Bug / Stuck
+description: Something is broken or you are blocked at a step.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This project currently supports only:
+        **Windows / VS Code >= 1.103 / ESP32-S3 / USB / ST7789**.
+
+  - type: checkboxes
+    id: prereq
+    attributes:
+      label: Prerequisites (please confirm)
+      options:
+        - label: I am on Windows
+          required: true
+        - label: My VS Code version is >= 1.103
+          required: true
+        - label: I am using ESP32-S3
+          required: true
+        - label: USB direct connection
+          required: true
+        - label: Display driver is ST7789
+          required: true
+
+  - type: dropdown
+    id: step
+    attributes:
+      label: Which step are you stuck on?
+      options:
+        - Device detection / Port selection
+        - Flash firmware
+        - Run demo
+        - Remote file explorer
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include exact error messages if possible.
+      placeholder: Describe the symptom / error.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: Describe the expected result.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs / screenshots
+      description: Paste Output logs or attach screenshots.
+      render: shell
+    validations:
+      required: false

@@ -1,0 +1,66 @@
+# .gitee/ISSUE_TEMPLATE/bug_stuck.yml
+name: 问题反馈（卡住 / 报错）
+description: 某一步无法继续，或结果与预期不一致。
+title: "[问题]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > 使用前提（当前版本强约束）
+        > Windows / VS Code ≥ 1.103 / ESP32-S3 / USB 直连 / ST7789
+
+  - type: checkboxes
+    id: prereq
+    attributes:
+      label: 请确认你的环境满足以下条件
+      options:
+        - label: Windows
+          required: true
+        - label: VS Code ≥ 1.103
+          required: true
+        - label: ESP32-S3
+          required: true
+        - label: USB 直连
+          required: true
+        - label: 显示屏驱动 ST7789
+          required: true
+
+  - type: dropdown
+    id: step
+    attributes:
+      label: 你卡在哪一步？
+      options:
+        - 识别设备 / 选择端口
+        - 烧录固件
+        - 运行示例
+        - 设备文件浏览
+        - 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么？
+      description: 请尽量贴出准确的报错/现象描述。
+      placeholder: 描述你看到的错误提示或异常现象。
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望的结果是什么？
+      placeholder: 描述你认为正确的下一步/正确输出。
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志 / 截图
+      description: 插件 Output 日志、错误弹窗截图都可以。
+      render: shell
+    validations:
+      required: false

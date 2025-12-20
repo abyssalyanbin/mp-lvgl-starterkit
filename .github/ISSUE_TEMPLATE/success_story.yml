@@ -1,0 +1,37 @@
+# .github/ISSUE_TEMPLATE/success_story.yml
+name: Success story
+description: You successfully ran it — share your scenario and what felt great.
+title: "[Success]: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: done
+    attributes:
+      label: What did you complete successfully?
+      placeholder: e.g., flashed firmware + ran demo, display lit up, UI loaded, etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why are you using it?
+      placeholder: learning / project validation / demo / prototype / etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: moment
+    attributes:
+      label: What made you feel “this is worth it”?
+      placeholder: One concrete moment is enough.
+    validations:
+      required: false
+
+  - type: textarea
+    id: smoother
+    attributes:
+      label: What could be smoother?
+      placeholder: If anything felt clunky, tell me which step and why.
+    validations:
+      required: false

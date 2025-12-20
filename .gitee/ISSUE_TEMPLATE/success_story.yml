@@ -1,0 +1,37 @@
+# .gitee/ISSUE_TEMPLATE/success_story.yml
+name: 成功反馈（我跑通了）
+description: 你已成功跑通流程，愿意分享场景与体验。
+title: "[成功]: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: done
+    attributes:
+      label: 你成功完成了哪些步骤？
+      placeholder: 例如成功烧录 + 跑 Demo、成功点亮屏幕、成功加载 UI 等。
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 你用它主要是为了什么？
+      placeholder: 学习 / 项目验证 / 演示 / 原型开发等。
+    validations:
+      required: true
+
+  - type: textarea
+    id: moment
+    attributes:
+      label: 有没有哪一步让你觉得“这个插件值了”？
+      placeholder: 一句话即可。
+    validations:
+      required: false
+
+  - type: textarea
+    id: smoother
+    attributes:
+      label: 有没有哪一步你觉得还能更顺一点？
+      placeholder: 如果有，描述“哪一步 + 你希望的改进”。
+    validations:
+      required: false

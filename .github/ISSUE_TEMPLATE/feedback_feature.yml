@@ -1,0 +1,44 @@
+# .github/ISSUE_TEMPLATE/feedback_feature.yml
+name: Feedback / Feature request
+description: Share feedback or propose improvements (within current supported scope).
+title: "[Feedback]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Supported scope:
+        **Windows / VS Code >= 1.103 / ESP32-S3 / USB / ST7789**.
+        Please keep feedback based on this setup.
+
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What are you using the extension for?
+      placeholder: e.g., bring up display, LVGL learning, prototyping UI, demo, etc.
+    validations:
+      required: true
+
+  - type: textarea
+    id: best
+    attributes:
+      label: Which part feels most valuable?
+      placeholder: One sentence is enough.
+    validations:
+      required: true
+
+  - type: textarea
+    id: pain
+    attributes:
+      label: Which part is the most painful or confusing?
+      placeholder: One sentence is enough.
+    validations:
+      required: true
+
+  - type: textarea
+    id: onechange
+    attributes:
+      label: If you could change only ONE thing, what would it be?
+      placeholder: Be specific about the step and the desired behavior.
+    validations:
+      required: true
